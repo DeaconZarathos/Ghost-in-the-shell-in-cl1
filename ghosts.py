@@ -1,4 +1,4 @@
-# Copyright (c) 2026 [TU NOMBRE]
+# Copyright (c) 2026 Jaime Alexander Roa
 # SPDX-License-Identifier: MIT
 # Parte del proyecto "Ghost in the Shell: Cyborg Shell Interface" (ver README.md).
 """
