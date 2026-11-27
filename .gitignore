@@ -1,0 +1,5 @@
+registros/
+__pycache__/
+*.pyc
+.env
+*.h5

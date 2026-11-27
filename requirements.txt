@@ -1,0 +1,4 @@
+numpy
+# The Cortical Labs SDK ("cl") is installed separately: it comes with the CL1,
+# or use the cl-sdk simulator from PyPI. tkinter ships with Python on Windows/macOS
+# (Linux: sudo apt install python3-tk).
